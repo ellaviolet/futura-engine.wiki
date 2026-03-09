@@ -2,6 +2,8 @@
 
 ## Useful Features
 
+***
+
 ## Gym Leaders & Elite Four
 * [Gym Leaders](https://github.com/ellaviolet/futura-engine/wiki/Gym-Leaders)
 * [Elite Four](url)
