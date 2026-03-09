@@ -1,12 +1,11 @@
 to be written
 
-**Jasmine**
-
-_Fairy Type_
-
-* **Alcremie** - Level 50
-* **Dachsbun** - Level 50
-* **Alolan Ninetales** - Level 50
-* **Florges** - Level 50
-* **Tinkatink** - Level 50
-* **Sylveon** - Level 50
+**Jasmine** - _Fairy Type_
+| Pokemon | Level|
+| -------- | ------- |
+| Alcremie  | 50 |
+| Dachsbun | 50 |
+| Alolan Ninetales | 50 |
+| Florges | 50 |
+| Tinkaton | 50 |
+| Sylveon | 50 |
