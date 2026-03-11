@@ -6,7 +6,7 @@
 
 ## Gym Leaders & Elite Four
 * [Gym Leaders](https://github.com/ellaviolet/futura-engine/wiki/Gym-Leaders)
-* [Elite Four](url)
+* [Elite Four](https://github.com/ellaviolet/futura-engine/wiki/Elite-Four)
 
 ## [Walkthrough](https://github.com/ellaviolet/futura-engine/wiki/Walkthrough)
 * [Gym 1](https://github.com/ellaviolet/futura-engine/wiki/Walkthrough-%E2%80%90-Gym-1)
