@@ -2,7 +2,7 @@
 
 ## Useful Features
 
-## Pokedex
+## [Pokedex](https://github.com/ellaviolet/futura-engine/wiki/Pokedex)
 
 ## Gym Leaders & Elite Four
 * [Gym Leaders](https://github.com/ellaviolet/futura-engine/wiki/Gym-Leaders)
