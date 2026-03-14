@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/75a48aaa-dfc3-4f1a-a101-f35e1da04d93" />
+
 Welcome to the Pokemon Futura Wiki!
 
 ### SYNOPSIS
