@@ -1,174 +1,174 @@
 | # |  | Name | Type 1 | Type 2 | Location/s |
 |---|---|---|---|---|---|
-| 1 | sprite | Turtwig | Type 1 | Type 2 | Route 1 |
-| 2 | sprite | Grotle | Type 1 | Type 2 | Route 1 |
-| 3 | sprite | Iron Bark | Type 1 | Type 2 | Route 1 |
-| 4 | sprite | Torchic | Type 1 | Type 2 | Route 1 |
-| 5 | sprite | Combusken | Type 1 | Type 2 | Route 1 |
-| 6 | sprite | Iron Flare | Type 1 | Type 2 | Route 1 |
-| 7 | sprite | Froakie | Type 1 | Type 2 | Route 1 |
-| 8 | sprite | Frogadier | Type 1 | Type 2 | Route 1 |
-| 9 | sprite | Iron Shuriken | Type 1 | Type 2 | Route 1 |
-| 10 | sprite | Pidgey | Type 1 | Type 2 | Route 1 |
-| 11 | sprite | Pidgeotto | Type 1 | Type 2 | Route 1 |
-| 12 | sprite | Futurian Pidgeot | Type 1 | Type 2 | Route 1 |
-| 13 | sprite | Flabebe | Type 1 | Type 2 | Route 1 |
-| 14 | sprite | Floette | Type 1 | Type 2 | Route 1 |
-| 15 | sprite | Florges | Type 1 | Type 2 | Route 1 |
-| 16 | sprite | Tadbulb | Type 1 | Type 2 | Route 1 |
-| 17 | sprite | Bellibolt | Type 1 | Type 2 | Route 1 |
-| 18 | sprite | Zigzagoon | Type 1 | Type 2 | Route 1 |
-| 19 | sprite | Linoone | Type 1 | Type 2 | Route 1 |
-| 20 | sprite | Ralts | Type 1 | Type 2 | Route 1 |
-| 21 | sprite | Kirlia | Type 1 | Type 2 | Route 1 |
-| 22 | sprite | Iron Valiant | Type 1 | Type 2 | Route 1 |
-| 23 | sprite | Glameow | Type 1 | Type 2 | Route 1 |
-| 24 | sprite | Purugly | Type 1 | Type 2 | Route 1 |
-| 25 | sprite | Weedle | Type 1 | Type 2 | Route 1 |
-| 26 | sprite | Kakuna | Type 1 | Type 2 | Route 1 |
-| 27 | sprite | Beedrill | Type 1 | Type 2 | Route 1 |
-| 28 | sprite | Pichu | Type 1 | Type 2 | Route 1 |
-| 29 | sprite | Pikachu | Type 1 | Type 2 | Route 1 |
-| 30 | sprite | Raichu | Type 1 | Type 2 | Route 1 |
-| 31 | sprite | Mankey | Type 1 | Type 2 | Route 1 |
-| 32 | sprite | Primeape | Type 1 | Type 2 | Route 1 |
-| 33 | sprite | Annihilape | Type 1 | Type 2 | Route 1 |
-| 34 | sprite | Shinx | Type 1 | Type 2 | Route 1 |
-| 35 | sprite | Luxio | Type 1 | Type 2 | Route 1 |
-| 36 | sprite | Luxray | Type 1 | Type 2 | Route 1 |
-| 37 | sprite | Rookidee | Type 1 | Type 2 | Route 1 |
-| 38 | sprite | Corvisquire | Type 1 | Type 2 | Route 1 |
-| 39 | sprite | Corviknight | Type 1 | Type 2 | Route 1 |
-| 40 | sprite | Dedenne | Type 1 | Type 2 | Route 1 |
-| 41 | sprite | Staryu | Type 1 | Type 2 | Route 1 |
-| 42 | sprite | Starmie | Type 1 | Type 2 | Route 1 |
-| 43 | sprite | Riolu | Type 1 | Type 2 | Route 1 |
-| 44 | sprite | Futurian Lucario | Type 1 | Type 2 | Route 1 |
-| 45 | sprite | Makuhita | Type 1 | Type 2 | Route 1 |
-| 46 | sprite | Iron Hands | Type 1 | Type 2 | Route 1 |
-| 47 | sprite | Emolga | Type 1 | Type 2 | Route 1 |
-| 48 | sprite | Sneasel | Type 1 | Type 2 | Route 1 |
-| 49 | sprite | Weavile | Type 1 | Type 2 | Route 1 |
-| 50 | sprite | Absol | Type 1 | Type 2 | Route 1 |
-| 51 | sprite | Obsidol | Type 1 | Type 2 | Route 1 |
-| 52 | sprite | Rolycoly | Type 1 | Type 2 | Route 1 |
-| 53 | sprite | Carkol | Type 1 | Type 2 | Route 1 |
-| 54 | sprite | Coalossal | Type 1 | Type 2 | Route 1 |
-| 55 | sprite | Tinkatink | Type 1 | Type 2 | Route 1 |
-| 56 | sprite | Tinkatuff | Type 1 | Type 2 | Route 1 |
-| 57 | sprite | Tinkaton | Type 1 | Type 2 | Route 1 |
-| 58 | sprite | Rotom | Type 1 | Type 2 | Route 1 |
-| 59 | sprite | Mareanie | Type 1 | Type 2 | Route 1 |
-| 60 | sprite | Toxapex | Type 1 | Type 2 | Route 1 |
-| 61 | sprite | Eevee | Type 1 | Type 2 | Route 1 |
-| 62 | sprite | Vaporeon | Type 1 | Type 2 | Route 1 |
-| 63 | sprite | Jolteon | Type 1 | Type 2 | Route 1 |
-| 64 | sprite | Flareon | Type 1 | Type 2 | Route 1 |
-| 65 | sprite | Espeon | Type 1 | Type 2 | Route 1 |
-| 66 | sprite | Umbreon | Type 1 | Type 2 | Route 1 |
-| 67 | sprite | Leafeon | Type 1 | Type 2 | Route 1 |
-| 68 | sprite | Glaceon | Type 1 | Type 2 | Route 1 |
-| 69 | sprite | Sylveon | Type 1 | Type 2 | Route 1 |
-| 70 | sprite | Bronzeon | Type 1 | Type 2 | Route 1 |
-| 71 | sprite | Shroomish | Type 1 | Type 2 | Route 1 |
-| 72 | sprite | Breloom | Type 1 | Type 2 | Route 1 |
-| 73 | sprite | Gligar | Type 1 | Type 2 | Route 1 |
-| 74 | sprite | Gliscor | Type 1 | Type 2 | Route 1 |
-| 75 | sprite | Barboach | Type 1 | Type 2 | Route 1 |
-| 76 | sprite | Whiscash | Type 1 | Type 2 | Route 1 |
-| 77 | sprite | Phanpy | Type 1 | Type 2 | Route 1 |
-| 78 | sprite | Iron Treads | Type 1 | Type 2 | Route 1 |
-| 79 | sprite | Snover | Type 1 | Type 2 | Route 1 |
-| 80 | sprite | Abomasnow | Type 1 | Type 2 | Route 1 |
-| 81 | sprite | Hatenna | Type 1 | Type 2 | Route 1 |
-| 82 | sprite | Hattrem | Type 1 | Type 2 | Route 1 |
-| 83 | sprite | Hatterene | Type 1 | Type 2 | Route 1 |
-| 84 | sprite | Phantump | Type 1 | Type 2 | Route 1 |
-| 85 | sprite | Trevenant | Type 1 | Type 2 | Route 1 |
-| 86 | sprite | Pikipek | Type 1 | Type 2 | Route 1 |
-| 87 | sprite | Trumbeak | Type 1 | Type 2 | Route 1 |
-| 88 | sprite | Toucannon | Type 1 | Type 2 | Route 1 |
-| 89 | sprite | Wiglett | Type 1 | Type 2 | Route 1 |
-| 90 | sprite | Wugtrio | Type 1 | Type 2 | Route 1 |
-| 91 | sprite | Abra | Type 1 | Type 2 | Route 1 |
-| 92 | sprite | Kadabra | Type 1 | Type 2 | Route 1 |
-| 93 | sprite | Alakazam | Type 1 | Type 2 | Route 1 |
-| 94 | sprite | Roggenrola | Type 1 | Type 2 | Route 1 |
-| 95 | sprite | Boldore | Type 1 | Type 2 | Route 1 |
-| 96 | sprite | Futurian Gigalith | Type 1 | Type 2 | Route 1 |
-| 97 | sprite | Swablu | Type 1 | Type 2 | Route 1 |
-| 98 | sprite | Altaria | Type 1 | Type 2 | Route 1 |
-| 99 | sprite | Machop | Type 1 | Type 2 | Route 1 |
-| 100 | sprite | Machoke | Type 1 | Type 2 | Route 1 |
-| 101 | sprite | Machamp | Type 1 | Type 2 | Route 1 |
-| 102 | sprite | Feebas | Type 1 | Type 2 | Route 1 |
-| 103 | sprite | Milotic | Type 1 | Type 2 | Route 1 |
-| 104 | sprite | Milcery | Type 1 | Type 2 | Route 1 |
-| 105 | sprite | Alcremie | Type 1 | Type 2 | Route 1 |
-| 106 | sprite | Buizel | Type 1 | Type 2 | Route 1 |
-| 107 | sprite | Floatzel | Type 1 | Type 2 | Route 1 |
-| 108 | sprite | Fidough | Type 1 | Type 2 | Route 1 |
-| 109 | sprite | Dachsbun | Type 1 | Type 2 | Route 1 |
-| 110 | sprite | Seel | Type 1 | Type 2 | Route 1 |
-| 111 | sprite | Dewgong | Type 1 | Type 2 | Route 1 |
-| 112 | sprite | Wooper | Type 1 | Type 2 | Route 1 |
-| 113 | sprite | Quagsire | Type 1 | Type 2 | Route 1 |
-| 114 | sprite | Honedge | Type 1 | Type 2 | Route 1 |
-| 115 | sprite | Doublade | Type 1 | Type 2 | Route 1 |
-| 116 | sprite | Futurian Aegislash | Type 1 | Type 2 | Route 1 |
-| 117 | sprite | Glimmet | Type 1 | Type 2 | Route 1 |
-| 118 | sprite | Glimmora | Type 1 | Type 2 | Route 1 |
-| 119 | sprite | Gastly | Type 1 | Type 2 | Route 1 |
-| 120 | sprite | Haunter | Type 1 | Type 2 | Route 1 |
-| 121 | sprite | Gengar | Type 1 | Type 2 | Route 1 |
-| 122 | sprite | Iron Bundle | Type 1 | Type 2 | Route 1 |
-| 123 | sprite | Swinub | Type 1 | Type 2 | Route 1 |
-| 124 | sprite | Piloswine | Type 1 | Type 2 | Route 1 |
-| 125 | sprite | Mamoswine | Type 1 | Type 2 | Route 1 |
-| 126 | sprite | Carvanha | Type 1 | Type 2 | Route 1 |
-| 127 | sprite | Futurian Sharpedo | Type 1 | Type 2 | Route 1 |
-| 128 | sprite | Tatsugiri | Type 1 | Type 2 | Route 1 |
-| 129 | sprite | Alolan Vulpix | Type 1 | Type 2 | Route 1 |
-| 130 | sprite | Alolan Ninetales | Type 1 | Type 2 | Route 1 |
-| 131 | sprite | Scyther | Type 1 | Type 2 | Route 1 |
-| 132 | sprite | Scizor | Type 1 | Type 2 | Route 1 |
-| 133 | sprite | Kleavor | Type 1 | Type 2 | Route 1 |
-| 134 | sprite | Zangoose | Type 1 | Type 2 | Route 1 |
-| 135 | sprite | Sewaddle | Type 1 | Type 2 | Route 1 |
-| 136 | sprite | Swadloon | Type 1 | Type 2 | Route 1 |
-| 137 | sprite | Leavanny | Type 1 | Type 2 | Route 1 |
-| 138 | sprite | Misdreavus | Type 1 | Type 2 | Route 1 |
-| 139 | sprite | Mismagius | Type 1 | Type 2 | Route 1 |
-| 140 | sprite | Fletchling | Type 1 | Type 2 | Route 1 |
-| 141 | sprite | Fletchinder | Type 1 | Type 2 | Route 1 |
-| 142 | sprite | Talonflame | Type 1 | Type 2 | Route 1 |
-| 143 | sprite | Klefki | Type 1 | Type 2 | Route 1 |
-| 144 | sprite | Tyrunt | Type 1 | Type 2 | Route 1 |
-| 145 | sprite | Tyrantrum | Type 1 | Type 2 | Route 1 |
-| 146 | sprite | Murkrow | Type 1 | Type 2 | Route 1 |
-| 147 | sprite | Honchkrow | Type 1 | Type 2 | Route 1 |
-| 148 | sprite | Numel | Type 1 | Type 2 | Route 1 |
-| 149 | sprite | Camerupt | Type 1 | Type 2 | Route 1 |
-| 150 | sprite | Deino | Type 1 | Type 2 | Route 1 |
-| 151 | sprite | Zweilous | Type 1 | Type 2 | Route 1 |
-| 152 | sprite | Iron Jugulis | Type 1 | Type 2 | Route 1 |
-| 153 | sprite | Larvesta | Type 1 | Type 2 | Route 1 |
-| 154 | sprite | Iron Moth | Type 1 | Type 2 | Route 1 |
-| 155 | sprite | Larvitar | Type 1 | Type 2 | Route 1 |
-| 156 | sprite | Pupitar | Type 1 | Type 2 | Route 1 |
-| 157 | sprite | Iron Thorns | Type 1 | Type 2 | Route 1 |
-| 158 | sprite | Dratini | Type 1 | Type 2 | Route 1 |
-| 159 | sprite | Dragonair | Type 1 | Type 2 | Route 1 |
-| 160 | sprite | Dragonite | Type 1 | Type 2 | Route 1 |
-| 161 | sprite | Iron Leaves | Type 1 | Type 2 | Route 1 |
-| 162 | sprite | Iron Boulder | Type 1 | Type 2 | Route 1 |
-| 163 | sprite | Iron Crown | Type 1 | Type 2 | Route 1 |
-| 164 | sprite | Dragoro | Type 1 | Type 2 | Route 1 |
-| 165 | sprite | Qiliri | Type 1 | Type 2 | Route 1 |
-| 166 | sprite | Phoera | Type 1 | Type 2 | Route 1 |
-| 167 | sprite | Miraidon | Type 1 | Type 2 | Route 1 |
-| 168 | sprite | Rayquaza | Type 1 | Type 2 | Route 1 |
-| 169 | sprite | Reshiram | Type 1 | Type 2 | Route 1 |
-| 170 | sprite | Zekrom | Type 1 | Type 2 | Route 1 |
-| 171 | sprite | Kyurem | Type 1 | Type 2 | Route 1 |
-| 172 | sprite | Genesect | Type 1 | Type 2 | Route 1 |
+| 1 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/turtwig/male/front.png?raw=true) | Turtwig | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) |  | Starter Pokemon - Satium Town |
+| 2 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/grotle/male/front.png?raw=true) | Grotle | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) |  | Evolve Only |
+| 3 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/torterra/male/front.png?raw=true) | Iron Bark | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | Evolve Only |
+| 4 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/torchic/male/front.png?raw=true) | Torchic | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) |  | Starter Pokemon - Satium Town |
+| 5 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/combusken/male/front.png?raw=true) | Combusken | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | Evolve Only |
+| 6 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/blaziken/male/front.png?raw=true) | Iron Flare | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | Evolve Only |
+| 7 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/froakie/male/front.png?raw=true) | Froakie | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | Starter Pokemon - Satium Town |
+| 8 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/frogadier/male/front.png?raw=true) | Frogadier | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | Evolve Only |
+| 9 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/greninja/male/front.png?raw=true) | Iron Shuriken | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | Evolve Only |
+| 10 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pidgey/male/front.png?raw=true) | Pidgey | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 11 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pidgeotto/male/front.png?raw=true) | Pidgeotto | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 12 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pidgeot/male/front.png?raw=true) | Futurian Pidgeot | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 13 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/flabebe/male/front.png?raw=true) | Flabebe | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 14 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/floette/male/front.png?raw=true) | Floette | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 15 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/florges/male/front.png?raw=true) | Florges | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 16 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tadbulb/male/front.png?raw=true) | Tadbulb | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 17 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/bellibolt/male/front.png?raw=true) | Bellibolt | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 18 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/zigzagoon/male/front.png?raw=true) | Zigzagoon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) |  | uhhhhh |
+| 19 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/linoone/male/front.png?raw=true) | Linoone | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) |  | uhhhhh |
+| 20 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/ralts/male/front.png?raw=true) | Ralts | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 21 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/kirlia/male/front.png?raw=true) | Kirlia | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 22 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_valiant/male/front.png?raw=true) | Iron Valiant | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | uhhhhh |
+| 23 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/glameow/male/front.png?raw=true) | Glameow | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) |  | uhhhhh |
+| 24 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/purugly/male/front.png?raw=true) | Purugly | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) |  | uhhhhh |
+| 25 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/weedle/male/front.png?raw=true) | Weedle | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 26 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/kakuna/male/front.png?raw=true) | Kakuna | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 27 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/beedrill/male/front.png?raw=true) | Beedrill | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 28 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pichu/male/front.png?raw=true) | Pichu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 29 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pikachu/male/front.png?raw=true) | Pikachu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 30 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/raichu/male/front.png?raw=true) | Raichu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 31 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/mankey/male/front.png?raw=true) | Mankey | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 32 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/primeape/male/front.png?raw=true) | Primeape | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 33 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/annihilape/male/front.png?raw=true) | Annihilape | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | uhhhhh |
+| 34 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/shinx/male/front.png?raw=true) | Shinx | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 35 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/luxio/male/front.png?raw=true) | Luxio | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 36 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/luxray/male/front.png?raw=true) | Luxray | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 37 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/rookidee/male/front.png?raw=true) | Rookidee | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) |  | uhhhhh |
+| 38 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/corvisquire/male/front.png?raw=true) | Corvisquire | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) |  | uhhhhh |
+| 39 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/corviknight/male/front.png?raw=true) | Corviknight | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 40 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dedenne/male/front.png?raw=true) | Dedenne | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 41 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/staryu/male/front.png?raw=true) | Staryu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 42 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/starmie/male/front.png?raw=true) | Starmie | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | uhhhhh |
+| 43 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/riolu/male/front.png?raw=true) | Riolu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 44 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/lucario/male/front.png?raw=true) | Futurian Lucario | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 45 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/makuhita/male/front.png?raw=true) | Makuhita | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 46 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_hands/male/front.png?raw=true) | Iron Hands | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | uhhhhh |
+| 47 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/emolga/male/front.png?raw=true) | Emolga | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 48 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/sneasel/male/front.png?raw=true) | Sneasel | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | uhhhhh |
+| 49 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/weavile/male/front.png?raw=true) | Weavile | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | uhhhhh |
+| 50 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/absol/male/front.png?raw=true) | Absol | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) |  | uhhhhh |
+| 51 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/obsidol/male/front.png?raw=true) | Obsidol | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 52 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/rolycoly/male/front.png?raw=true) | Rolycoly | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) |  | uhhhhh |
+| 53 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/carkol/male/front.png?raw=true) | Carkol | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | uhhhhh |
+| 54 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/coalossal/male/front.png?raw=true) | Coalossal | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | uhhhhh |
+| 55 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tinkatink/male/front.png?raw=true) | Tinkatink | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 56 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tinkatuff/male/front.png?raw=true) | Tinkatuff | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 57 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tinkaton/male/front.png?raw=true) | Tinkaton | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 58 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/rotom/male/front.png?raw=true) | Rotom | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | uhhhhh |
+| 59 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/mareanie/male/front.png?raw=true) | Mareanie | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | uhhhhh |
+| 60 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/toxapex/male/front.png?raw=true) | Toxapex | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | uhhhhh |
+| 61 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/eevee/male/front.png?raw=true) | Eevee | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) |  | uhhhhh |
+| 62 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/vaporeon/male/front.png?raw=true) | Vaporeon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 63 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/jolteon/male/front.png?raw=true) | Jolteon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) |  | uhhhhh |
+| 64 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/flareon/male/front.png?raw=true) | Flareon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) |  | uhhhhh |
+| 65 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/espeon/male/front.png?raw=true) | Espeon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 66 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/umbreon/male/front.png?raw=true) | Umbreon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) |  | uhhhhh |
+| 67 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/leafeon/male/front.png?raw=true) | Leafeon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) |  | uhhhhh |
+| 68 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/glaceon/male/front.png?raw=true) | Glaceon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) |  | uhhhhh |
+| 69 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/sylveon/male/front.png?raw=true) | Sylveon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 70 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/bronzeon/male/front.png?raw=true) | Bronzeon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) |  | uhhhhh |
+| 71 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/shroomish/male/front.png?raw=true) | Shroomish | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) |  | uhhhhh |
+| 72 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/breloom/male/front.png?raw=true) | Breloom | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) | uhhhhh |
+| 73 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/gligar/male/front.png?raw=true) | Gligar | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 74 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/gliscor/male/front.png?raw=true) | Gliscor | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 75 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/barboach/male/front.png?raw=true) | Barboach | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 76 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/whiscash/male/front.png?raw=true) | Whiscash | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 77 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/phanpy/male/front.png?raw=true) | Phanpy | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) |  | uhhhhh |
+| 78 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_treads/male/front.png?raw=true) | Iron Treads | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 79 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/snover/male/front.png?raw=true) | Snover | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | uhhhhh |
+| 80 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/abomasnow/male/front.png?raw=true) | Abomasnow | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | uhhhhh |
+| 81 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/hatenna/male/front.png?raw=true) | Hatenna | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 82 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/hattrem/male/front.png?raw=true) | Hattrem | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 83 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/hatterene/male/front.png?raw=true) | Hatterene | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 84 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/phantump/male/front.png?raw=true) | Phantump | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | uhhhhh |
+| 85 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/trevenant/male/front.png?raw=true) | Trevenant | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | uhhhhh |
+| 86 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pikipek/male/front.png?raw=true) | Pikipek | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 87 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/trumbeak/male/front.png?raw=true) | Trumbeak | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 88 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/toucannon/male/front.png?raw=true) | Toucannon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 89 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/wiglett/male/front.png?raw=true) | Wiglett | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 90 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/wugtrio/male/front.png?raw=true) | Wugtrio | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 91 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/abra/male/front.png?raw=true) | Abra | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 92 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/kadabra/male/front.png?raw=true) | Kadabra | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 93 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/alakazam/male/front.png?raw=true) | Alakazam | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) |  | uhhhhh |
+| 94 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/roggenrola/male/front.png?raw=true) | Roggenrola | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) |  | uhhhhh |
+| 95 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/boldore/male/front.png?raw=true) | Boldore | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) |  | uhhhhh |
+| 96 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/gigalith/male/front.png?raw=true) | Futurian Gigalith | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) |  | uhhhhh |
+| 97 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/swablu/male/front.png?raw=true) | Swablu | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 98 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/altaria/male/front.png?raw=true) | Altaria | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 99 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/machop/male/front.png?raw=true) | Machop | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 100 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/machoke/male/front.png?raw=true) | Machoke | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 101 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/machamp/male/front.png?raw=true) | Machamp | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fighting.png) |  | uhhhhh |
+| 102 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/feebas/male/front.png?raw=true) | Feebas | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 103 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/milotic/male/front.png?raw=true) | Milotic | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 104 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/milcery/male/front.png?raw=true) | Milcery | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 105 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/alcremie/male/front.png?raw=true) | Alcremie | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 106 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/buizel/male/front.png?raw=true) | Buizel | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 107 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/floatzel/male/front.png?raw=true) | Floatzel | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 108 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/fidough/male/front.png?raw=true) | Fidough | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 109 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dachsbun/male/front.png?raw=true) | Dachsbun | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) |  | uhhhhh |
+| 110 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/seel/male/front.png?raw=true) | Seel | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) |  | uhhhhh |
+| 111 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dewgong/male/front.png?raw=true) | Dewgong | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | uhhhhh |
+| 112 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/wooper/male/front.png?raw=true) | Wooper | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 113 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/quagsire/male/front.png?raw=true) | Quagsire | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 114 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/honedge/male/front.png?raw=true) | Honedge | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | uhhhhh |
+| 115 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/doublade/male/front.png?raw=true) | Doublade | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | uhhhhh |
+| 116 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/aegislash/male/front.png?raw=true) | Futurian Aegislash | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | uhhhhh |
+| 117 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/glimmet/male/front.png?raw=true) | Glimmet | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 118 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/glimmora/male/front.png?raw=true) | Glimmora | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 119 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/gastly/male/front.png?raw=true) | Gastly | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 120 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/haunter/male/front.png?raw=true) | Haunter | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 121 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/gengar/male/front.png?raw=true) | Gengar | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 122 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_bundle/male/front.png?raw=true) | Iron Bundle | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | uhhhhh |
+| 123 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/swinub/male/front.png?raw=true) | Swinub | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 124 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/piloswine/male/front.png?raw=true) | Piloswine | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 125 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/mamoswine/male/front.png?raw=true) | Mamoswine | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) |  | uhhhhh |
+| 126 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/carvanha/male/front.png?raw=true) | Carvanha | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | uhhhhh |
+| 127 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/sharpedo/male/front.png?raw=true) | Futurian Sharpedo | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | uhhhhh |
+| 128 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tatsugiri/male/front.png?raw=true) | Tatsugiri | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/water.png) | uhhhhh |
+| 129 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/vulpix_alolan/male/front.png?raw=true) | Alolan Vulpix | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) |  | uhhhhh |
+| 130 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/ninetales_alolan/male/front.png?raw=true) | Alolan Ninetales | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 131 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/scyther/male/front.png?raw=true) | Scyther | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 132 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/scizor/male/front.png?raw=true) | Scizor | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 133 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/kleavor/male/front.png?raw=true) | Kleavor | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | uhhhhh |
+| 134 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/zangoose/male/front.png?raw=true) | Zangoose | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 135 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/sewaddle/male/front.png?raw=true) | Sewaddle | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | uhhhhh |
+| 136 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/swadloon/male/front.png?raw=true) | Swadloon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | uhhhhh |
+| 137 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/leavanny/male/front.png?raw=true) | Leavanny | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | uhhhhh |
+| 138 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/misdreavus/male/front.png?raw=true) | Misdreavus | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) |  | uhhhhh |
+| 139 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/mismagius/male/front.png?raw=true) | Mismagius | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) |  | uhhhhh |
+| 140 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/fletchling/male/front.png?raw=true) | Fletchling | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/normal.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 141 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/fletchinder/male/front.png?raw=true) | Fletchinder | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 142 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/talonflame/male/front.png?raw=true) | Talonflame | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 143 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/klefki/male/front.png?raw=true) | Klefki | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fairy.png) | uhhhhh |
+| 144 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tyrunt/male/front.png?raw=true) | Tyrunt | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | uhhhhh |
+| 145 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/tyrantrum/male/front.png?raw=true) | Tyrantrum | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | uhhhhh |
+| 146 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/murkrow/male/front.png?raw=true) | Murkrow | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 147 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/honchkrow/male/front.png?raw=true) | Honchkrow | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 148 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/numel/male/front.png?raw=true) | Numel | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 149 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/camerupt/male/front.png?raw=true) | Camerupt | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 150 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/deino/male/front.png?raw=true) | Deino | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | uhhhhh |
+| 151 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/zweilous/male/front.png?raw=true) | Zweilous | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | uhhhhh |
+| 152 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_jugulis/male/front.png?raw=true) | Iron Jugulis | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 153 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/larvesta/male/front.png?raw=true) | Larvesta | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | uhhhhh |
+| 154 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_moth/male/front.png?raw=true) | Iron Moth | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/poison.png) | uhhhhh |
+| 155 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/larvitar/male/front.png?raw=true) | Larvitar | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 156 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/pupitar/male/front.png?raw=true) | Pupitar | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ground.png) | uhhhhh |
+| 157 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_thorns/male/front.png?raw=true) | Iron Thorns | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | uhhhhh |
+| 158 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dratini/male/front.png?raw=true) | Dratini | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) |  | uhhhhh |
+| 159 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dragonair/male/front.png?raw=true) | Dragonair | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) |  | uhhhhh |
+| 160 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dragonite/male/front.png?raw=true) | Dragonite | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | uhhhhh |
+| 161 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_leaves/male/front.png?raw=true) | Iron Leaves | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/grass.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | uhhhhh |
+| 162 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_boulder/male/front.png?raw=true) | Iron Boulder | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/rock.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | uhhhhh |
+| 163 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/iron_crown/male/front.png?raw=true) | Iron Crown | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | uhhhhh |
+| 164 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/dragoro/male/front.png?raw=true) | Dragoro | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/psychic.png) | uhhhhh |
+| 165 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/qiliri/male/front.png?raw=true) | Qiliri | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ghost.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | uhhhhh |
+| 166 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/phoera/male/front.png?raw=true) | Phoera | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dark.png) | Team Cyber Tower |
+| 167 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/miraidon/male/front.png?raw=true) | Miraidon | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | Zero Site |
+| 168 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/rayquaza/male/front.png?raw=true) | Rayquaza | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/flying.png) | Mysterious Pillar |
+| 169 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/reshiram/male/front.png?raw=true) | Reshiram | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/fire.png) | Dragonspiral Shrine |
+| 170 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/zekrom/male/front.png?raw=true) | Zekrom | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/electric.png) | Dragonspiral Shrine |
+| 171 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/kyurem/male/front.png?raw=true) | Kyurem | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/dragon.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/ice.png) | Dragonspiral Shrine (requires Reshiram and Zekrom in party) |
+| 172 | ![alt](https://github.com/ellaviolet/futura-engine/blob/main/data/graphics/sprites/genesect/male/front.png?raw=true) | Genesect | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/bug.png) | ![alt](https://raw.githubusercontent.com/msikma/pokesprite/master/misc/types/go/steel.png) | Team Cyber Basement |
